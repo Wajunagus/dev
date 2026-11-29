@@ -17,9 +17,11 @@
     <main>
         <section>
             <h2>Inline</h2>
-            <pre>
-                <code>&lt;html style=&quot;background: blue&quot;&gt;&lt;/html&gt;</code>
-            </pre>
+<pre>
+<code>
+&lt;html style=&quot;background: blue&quot;&gt;&lt;/html&gt;
+</code>
+</pre>
             <p>You've got a style attribute, which is an attribute that is globally available to all tags, not just HTML, but anything else.</p>
             <p>As we know, normally attributes look like this:</p>
             <ul>
@@ -40,19 +42,19 @@
         <hr>
         <section>
             <h2>Internal</h2>
-            <pre>
-                <code>
-                    &lt;html&gt;
-                        &lt;head&gt;
-                            &lt;style&gt;
-                                html &#123;
-                                 background: red;
-                                &#125;
-                            &lt;/style&gt;
-                        &lt;/head&gt;
-                    &lt;/html&gt;
-                </code>
-            </pre>
+<pre>
+<code>
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;style&gt;
+            html &#123;
+                background: red;
+            &#125;
+        &lt;/style&gt;
+    &lt;/head&gt;
+&lt;/html&gt;
+</code>
+</pre>
             <p>This is done through a special HTML tag called the "style element."</p>
             <p>Our internal style can apply to anywhere within the same HTML document.</p>
             <p>What we have to add in addition is what we call a "<strong>Selector</strong>," & this selector comes before a set of curly braces & then the CSS goes in between these two sets of curly braces.</p>
@@ -65,18 +67,18 @@
             <h2>External</h2>
             <p>The biggest difference between the internal & inline styles is that this actually lives in a completely separate file.</p>
             <p>Now, how do we link up the style sheet file with our index.html?</p>
-            <pre>
-                <code>
-                    &lt;html&gt;
-                        &lt;head&gt;
-                            &lt;link&gt;
-                                rel="stylesheet"
-                                href="./styles.css"
-                            /&gt;
-                        &lt;/head&gt;
-                    &lt;/html&gt;
-                </code>
-            </pre>
+<pre>
+<code>
+&lt;html&gt;
+    &lt;head&gt;
+        &lt;link&gt;
+            rel="stylesheet"
+            href="./styles.css"
+        /&gt;
+    &lt;/head&gt;
+&lt;/html&gt;
+</code>
+</pre>
             <p>Well, inside the head section of our HTML, we would add a link element which you'll notice is a <span class="imp">self-closing tag</span>, so it doesn't need a closing tag.</p>
             <p>And we have 2 things that we normally write:</p>
             <ol>
@@ -105,22 +107,22 @@
             <h3>5.1 Adding CSS</h3>
             <p>Let's try an exercise & see how to add CSS in various different ways to our HTML file.</p>
             <a href="./5.1AddingCSS/index.html" target="_blank">5.1 Adding CSS</a>
-            <h4>index.html</h4>
-            <pre>
-                <code>
-                    &lt;!DOCTYPE html&gt;
-                    &lt;html lang="en"&gt;
-                    &lt;head&gt;
-                        &lt;meta charset="UTF-8"&gt;
-                        &lt;title&gt;Adding CSS&lt;/title&gt;
-                    &lt;/head&gt;
-                    &lt;body&gt;
-                        &lt;h1&gt;Three Methods of Adding CSS&lt;/h1&gt;
-                        &lt;!-- <span class="imp">Create 3 Links to The 3 Webpages: inline, internal and external</span> --&gt;
-                    &lt;/body&gt;
-                    &lt;/html&gt;
-                </code>
-            </pre>
+<pre>
+<h4>index.html</h4>
+<code>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Adding CSS&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Three Methods of Adding CSS&lt;/h1&gt;
+    &lt;!-- <span class="imp">Create 3 Links to The 3 Webpages: inline, internal and external</span> --&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code>
+</pre>
             <p>In this exercise, there is a little bit of revision about creating multiple web pages, about file paths, but more importantly, we want you to practice using the 3 different ways of adding CSS; inline, internal & external.</p>
             <p>If you had any issues @all, be sure to go back into your code & fix anything that was wrong & make sure that you've understood the 3 different ways of adding CSS.</p>
         </section>
