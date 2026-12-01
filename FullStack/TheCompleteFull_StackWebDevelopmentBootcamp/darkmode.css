@@ -65,10 +65,14 @@ pre {
     text-align: left;
     margin: 20px 0;
     padding: 15px;
-    background-color: #f4f4f4;
-    color: #333;
+    background-color: #151515;
+    color: lightgray;
+    border: 1px solid #333;
     border-radius: 5px;
     overflow-x: auto;
+}
+pre code {
+    font-family: Consolas, monospace;
 }
 section {
     margin-top: 5px;
