@@ -36,6 +36,10 @@ header p {
 header span {
     color: darkgray;
 }
+.hl { /* highlight */
+    padding: 0 2px;
+    background-color: #f4f4f4;
+}
 img {
     margin: 1px 0;
     width: 100%;
