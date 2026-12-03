@@ -22,7 +22,7 @@
 &lt;html style=&quot;background: blue&quot;&gt;&lt;/html&gt;
 </code>
 </pre>
-            <p>You've got a <span class="imp">style attribute</span>, which is an attribute that is <span class="imp">globally available</span> to all tags, not just HTML, but anything else.</p>
+            <p>You've got a <span class="hlt">style attribute</span>, which is an attribute that is <span class="hlt">globally available</span> to all tags, not just HTML, but anything else.</p>
             <div class="key">
             <p>As we know, normally attributes look like this:</p>
                 <ul>
@@ -34,12 +34,12 @@
             <p class="key">In the value-section is where we add our CSS code.</p>
             <p>Our CSS code is broken down like this:</p>
             <ol>
-                <li>The first part of it, is the <strong>property</strong> that you want to change.</li>
-                <li>And the second part, is the <strong>value</strong> of that property that you want to set it to.</li>
+                <li>The first part of it, is the <span class="hlt">property</span> that you want to change.</li>
+                <li>And the second part, is the <span class="hlt">value</span> of that property that you want to set it to.</li>
             </ol>
             <p>Inline elements are really useful for adding CSS style to just a single element on your HTML page.</p>
-            <p class="imp">It's only for specific sections, or when you're testing, or when you only want it in <span class="hl">one single element</span>, or one line in your HTML document.</p>
-            <p class="key">And remember that the inline style goes in the <span class="hl">opening tag</span> of the <span class="hl">element</span> that you want to <span class="hl">target</span>.</p>
+            <p class="imp">It's only for specific sections, or when you're testing, or when you only want it in <span class="hlt">one single element</span>, or one line in your HTML document.</p>
+            <p class="key">And remember that the inline style goes in the <span class="hlt">opening tag</span> of the <span class="hlt">element</span> that you want to <span class="hlt">target</span>.</p>
         </section>
         <hr>
         <section>
@@ -57,17 +57,18 @@
 &lt;/html&gt;
 </code>
 </pre>
-            <p>This is done through a special HTML tag called the "style element."</p>
-            <p>Our internal style can apply to anywhere within the same HTML document.</p>
-            <p>What we have to add in addition is what we call a "<strong>Selector</strong>," & this selector comes before a set of curly braces & then the CSS goes in between these two sets of curly braces.</p>
-            <p>Our internal styling can apply to anywhere in our HTML document, & inside we can target or select as many elements as we want.</p>
-            <p>Internal styles are really useful for applying it only to one HTML document.</p>
-            <p>We add internal styling usually by putting it inside the head section. So between the open & closing tags of the head element, & this is a convention that most developers will stick to, although this will work no matter where you put the style element.</p>
+            <p>This is done through a special HTML tag called the "<span class="hlt">style element</span>."</p>
+            <p>What we have to add in addition is what we call a "<span class="hlt">Selector</span>," & this selector comes before a set of curly braces & then the CSS goes in between these two sets of curly braces.</p>
+            <div class="key">
+                <p>Our internal styling can apply to anywhere in our HTML document, & inside we can target or select as many elements as we want.</p>
+                <p>Internal styles are really useful for applying it only to one HTML document.</p>
+                <p>We add internal styling usually by putting it inside the head section. So between the open & closing tags of the <span class="hlt">head element</span>, & this is a convention that most developers will stick to, although this will work no matter where you put the style element.</p>
+            </div>
         </section>
         <hr>
         <section>
             <h2>External</h2>
-            <p>The biggest difference between the internal & inline styles is that this actually lives in a completely separate file.</p>
+            <p>The biggest difference between the internal & inline styles is that this actually <span class="hlt">lives in a completely separate file.</span></p>
             <p>Now, how do we link up the style sheet file with our index.html?</p>
 <pre>
 <code>
@@ -81,21 +82,25 @@
 &lt;/html&gt;
 </code>
 </pre>
-            <p>Well, inside the head section of our HTML, we would add a link element which you'll notice is a <span class="imp">self-closing tag</span>, so it doesn't need a closing tag.</p>
+            <p>Well, inside the head section of our HTML, we would add a <span class="hlt">link element</span> which you'll notice is a <span class="hlt">self-closing tag</span>, so it doesn't need a closing tag.</p>
             <p>And we have 2 things that we normally write:</p>
-            <ol>
-                <li>A relationship(rel), which refers to what is the role of this thing that we're linking to.</li>
-                <li>
-                    <p>href, which is where is it located.</p>
-                    <p>In this case, we're saying it's in the same directory, & it's inside a file called styles.css</p>
-                </li>
-            </ol>
-            <p>And this style of external CSS is what's used most commonly in web development.</p>
-            <p>And this is what we're going to be focusing on most of the time.</p>
+            <div class="key">
+                <ol>
+                    <li>A <span class="hlt">relationship(rel)</span>, which refers to what is the <span class="hlt">role</span> of this thing that we're linking to.</li>
+                    <li>
+                        <p><span class="hlt">href</span>, which is where is it <span class="hlt">located</span>.</p>
+                        <p>In this case, we're saying it's in the same directory, & it's inside a file called styles.css</p>
+                    </li>
+                </ol>
+            </div>
+            <div class="key">
+                <p>And this style of <span class="hlt">external CSS</span> is what's used most commonly in web development.</p>
+                <p>And this is what we're going to be focusing on most of the time.</p>
+            </div>
         </section>
         <hr>
         <section>
-            <p class="key">But it's important to be aware of the other 2 styles, the <strong>inline</strong> & the <strong>internal</strong>, because you'll see it out there in the wild in other people's CSS code.</p>
+            <p class="key">But it's important to be aware of the other 2 styles, the <span class="hlt">inline</span> & the <span class="hlt">internal</span>, because you'll see it out there in the wild in other people's CSS code.</p>
             <p>So remember, inline is really useful when you only want to target a single element.</p>
             <p>Internal is really useful when you only want to target a single web page.</p>
             <p class="key">But for most cases & when you have a multi-page website, then what you're going to need is the external way of adding CSS through the use of a separate file.</p>
@@ -130,7 +135,7 @@
         </section>
         <hr>
         <section>
-            <p>In the next lesson, we're going to learn more about the different selectors that we can use to select different parts of our HTML file.</p>
+            <p>In the next lesson, we're going to learn more about the different <span class="hlt">selectors</span> that we can use to select different parts of our HTML file.</p>
         </section>
     </main>
 </body>

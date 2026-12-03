@@ -8,6 +8,9 @@ a {
 body {
     background-color: black;
 }
+div {
+    margin: 5px 0;
+}
 h1 {
     color: olive;
 }
@@ -36,9 +39,11 @@ header p {
 header span {
     color: darkgray;
 }
-.hl { /* highlight */
-    padding: 0 2px;
-    background-color: #f4f4f4;
+.hlt { /* highlight */
+    padding: 0 4px;
+    background-color: #164e63;
+    color: #a5f3fc;
+    border-radius: 3px;
 }
 img {
     margin: 1px 0;
@@ -55,10 +60,6 @@ img {
     border-left: 3px solid red;
     background-color: rgb(31, 45, 65);
     width: fit-content;
-}
-.imp { /* important */
-    padding: 0 3px;
-    color: cadetblue;
 }
 main {
     margin: auto;
@@ -83,10 +84,6 @@ section {
     margin-bottom: 5px;
     padding: 5px 10px;
     color: darkgrey;
-}
-strong {
-    font-weight: normal;
-    color: lightgreen;
 }
 ul.lst { /* list-style-type */
     list-style-type: none;
