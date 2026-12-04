@@ -39,10 +39,22 @@ header p {
 header span {
     color: darkgray;
 }
-.hlt { /* highlight */
+.hlt { /* Highlight: General highlighting */
     padding: 0 4px;
     background-color: #164e63;
     color: #a5f3fc;
+    border-radius: 3px;
+}
+.dnc { /* Highlight: Definitions & technical concepts */
+    padding: 0 4px;
+    background-color: #3b2f63;
+    color: #ddd6fe;
+    border-radius: 3px;
+}
+.iwk { /* Highlight: Important warnings & key points */
+    padding: 0 4px;
+    background-color: #78350f;
+    color: #fde68a;
     border-radius: 3px;
 }
 img {
