@@ -70,7 +70,7 @@ img {
 .key {
     padding: 10px;
     border-left: 3px solid red;
-    background-color: rgb(31, 45, 65);
+    background-color: #101010;
     width: fit-content;
 }
 main {
