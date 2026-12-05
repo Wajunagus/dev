@@ -41,8 +41,8 @@ header span {
 }
 .hlt { /* Highlight: General highlighting */
     padding: 0 4px;
-    background-color: #164e63;
-    color: #a5f3fc;
+    background-color: #1e3a5f;
+    color: #bfdbfe;
     border-radius: 3px;
 }
 .dnc { /* Highlight: Definitions & technical concepts */
@@ -53,8 +53,8 @@ header span {
 }
 .iwk { /* Highlight: Important warnings & key points */
     padding: 0 4px;
-    background-color: #78350f;
-    color: #fde68a;
+    background-color: #164333;
+    color: #a7f3d0;
     border-radius: 3px;
 }
 img {
