@@ -92,10 +92,12 @@ pre code {
     font-family: Consolas, monospace;
 }
 section {
-    margin-top: 5px;
-    margin-bottom: 5px;
+    margin: 5px 0;
     padding: 5px 10px;
-    color: darkgrey;
+    background-color: #101010;
+    color: lightgray;
+    border: 1px solid #333;
+    border-radius: 5px;
 }
 ul.lst { /* list-style-type */
     list-style-type: none;
