@@ -58,14 +58,13 @@ header span {
     border-radius: 3px;
 }
 img {
-    margin: 1px 0;
+    margin: auto;
     width: 100%;
     border-radius: 10px;
 }
-.img70 {
-    margin-left: auto;
-    margin-right: auto;
-    width: 70%;
+.img90 {
+    margin: auto;
+    width: 90%;
 }
 .key {
     padding: 10px;
