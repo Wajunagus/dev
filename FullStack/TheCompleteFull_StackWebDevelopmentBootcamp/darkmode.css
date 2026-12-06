@@ -68,9 +68,11 @@ img {
 }
 .key {
     padding: 10px;
-    border-left: 3px solid red;
-    background-color: #101010;
+    border-left: 3px solid #60A5FA;
+    background-color: #172536;
+    color: #BFDBFE;
     width: fit-content;
+    border-radius: 3px;
 }
 main {
     margin: auto;
