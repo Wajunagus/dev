@@ -39,22 +39,36 @@ header p {
 header span {
     color: darkgray;
 }
-.hlt { /* Highlight: General highlighting */
+/* Highlight: General highlighting */
+.hlt {
     padding: 0 4px;
     background-color: #1e3a5f;
     color: #bfdbfe;
+    border: 1px solid #315782;
     border-radius: 3px;
 }
-.dnc { /* Highlight: Definitions & technical concepts */
+/* Highlight: Definitions & technical concepts */
+.dnc {
     padding: 0 4px;
     background-color: #3b2f63;
     color: #ddd6fe;
+    border: 1px solid #554486;
     border-radius: 3px;
 }
-.iwk { /* Highlight: Important warnings & key points */
+/* Highlight: Examples */
+.exm {
+    padding: 0 5px;
+    background-color: #493719;
+    color: #fde68a;
+    border: 1px solid #705326;
+    border-radius: 3px;
+}
+/* Highlight: Important warnings & key points */
+.iwk {
     padding: 0 4px;
     background-color: #164333;
     color: #a7f3d0;
+    border: 1px solid #24634c;
     border-radius: 3px;
 }
 img {
@@ -68,9 +82,9 @@ img {
 }
 .key {
     padding: 10px;
-    border-left: 3px solid #60A5FA;
-    background-color: #172536;
-    color: #BFDBFE;
+    border-left: 3px solid #A78BFA;
+    background-color: #211B30;
+    color: #DDD6FE;
     width: fit-content;
     border-radius: 3px;
 }
@@ -100,7 +114,8 @@ section {
     border: 1px solid #333;
     border-radius: 5px;
 }
-ul.lst { /* list-style-type */
+/* list-style-type */
+ul.lst {
     list-style-type: none;
     margin: 0;
     padding: 0;
